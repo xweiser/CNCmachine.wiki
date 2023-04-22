@@ -1,4 +1,4 @@
-![](https://github.com/xweiser/CNCmachine/blob/main/bensCNC_projec.jpg)# Welcome to the CNCmachine wiki!
+
 
 # Reference Projects
 ## Commercial available prodacts
