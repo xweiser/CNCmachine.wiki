@@ -1,2 +1,2 @@
 Das hier ist ein Entwurf zu einem Plasmacutter, den ich mal bauen wollte. Könnte sich vielleicht mit der CNC dann erledigen. Vermutlich muß ich dann aber ordentlich in die Abschirmung investieren, denn so ein Plasmaschneider produziert viele Störungen, die eine Steuerung gar nicht mag.
-https://cloud.franken.de/apps/files/?dir=/se/cncclub/Bilder&openfile=1590936
+![Bens_CNC_v1](https://user-images.githubusercontent.com/75980532/233777889-fd67c641-0067-4535-83e2-59e10bd30d49.png)
