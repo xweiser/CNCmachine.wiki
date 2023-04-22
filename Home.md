@@ -7,4 +7,5 @@ https://www.ebay.de/itm/134538849261?hash=item1f5323ebed:g:Lf4AAOSwOf5kI-bV&amda
 
 [Existing projects]
 
-![](https://github.com/xweiser/CNCmachine/blob/main/bensCNC_projec.jpg)
+
+
