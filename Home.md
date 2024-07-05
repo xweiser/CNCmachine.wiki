@@ -19,6 +19,15 @@ https://www.wabeco-remscheid.de/ubersicht-frasmaschinen
 
 http://m-hoch-5.de/cnc-steuerung.html
 
+https://www.foxalien.com/en-de/collections/cnc-router/products/flagship-cnc-router-machine-cl-4x4?variant=41386558980233
+
+https://de.sainsmart.com/collections/breakout-board/products/rotationsmodul-kit
+
+https://www.makera.com/products/carvera
+
+
+
+
 
 [Existing projects]
 
@@ -34,4 +43,9 @@ This card can be ordered here:
 
 Once we will implement additional resolvers, then we need the following card: 7i95T
 However this card is not yet supported by Linux CNC
+
+# CAM and Controll
+https://www.estlcam.de/estlcam.php
+https://planet-cnc.com/software.html
+https://edingcnc.com/product/cnc530/?_gl=1*nwwn7n*_up*MQ..*_ga*ODkyNTI5MTEyLjE3MTkzNDEzNjQ.*_ga_G8V3KZYQ63*MTcyMDE4OTM3OS4yLjAuMTcyMDE4OTM3OS4wLjAuMA..*_ga_QW7BG3X45E*MTcyMDE4OTM3OS4yLjAuMTcyMDE4OTM3OS4wLjAuMA..
 
