@@ -31,6 +31,12 @@ https://www.makera.com/products/carvera
 
 [Existing projects]
 
+# DIY Projects
+Maslow CNC using Ropes achieving big formats
+
+https://www.maslowcnc.com/start-building
+
+
 # Hardware & Software Base
 ## Motion Controller
 We have decided to use the Mesa Card in combination with a Linux CNC
