@@ -28,6 +28,8 @@ https://www.makera.com/products/carvera
 
 https://www.rootcnc.com/
 
+https://indystry.cc/indymill/
+
 
 [Existing projects]
 
